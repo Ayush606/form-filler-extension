@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Form Filler</title>
+		<style>
+			body {
+				font-family: Arial, sans-serif;
+				padding: 10px;
+				width: 300px;
+			}
+			.field {
+				margin-bottom: 8px;
+			}
+			label {
+				display: block;
+				font-size: 12px;
+				margin-bottom: 2px;
+			}
+			input,
+			textarea {
+				width: 100%;
+				padding: 4px;
+				box-sizing: border-box;
+			}
+			button {
+				width: 100%;
+				padding: 6px;
+				margin-top: 6px;
+			}
+			.hint {
+				font-size: 10px;
+				color: #555;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="field">
+			<label for="firstName">First Name <span class="hint">1</span></label>
+			<input type="text" id="firstName" placeholder="First Name" />
+		</div>
+		<div class="field">
+			<label for="lastName">Last Name <span class="hint">2</span></label>
+			<input type="text" id="lastName" placeholder="Last Name" />
+		</div>
+		<div class="field">
+			<label for="fullName">Full Name <span class="hint">3</span></label>
+			<input type="text" id="fullName" placeholder="Full Name" />
+		</div>
+		<div class="field">
+			<label for="email">Email <span class="hint">4</span></label>
+			<input type="email" id="email" placeholder="Email" />
+		</div>
+		<div class="field">
+			<label for="phone">Phone <span class="hint">5</span></label>
+			<input type="tel" id="phone" placeholder="Phone Number" />
+		</div>
+		<div class="field">
+			<label for="subject">Subject <span class="hint">6</span></label>
+			<input type="text" id="subject" placeholder="Subject" />
+		</div>
+		<div class="field">
+			<label for="message">Message <span class="hint">7</span></label>
+			<textarea id="message" rows="4" placeholder="Your message..."></textarea>
+		</div>
+		<button id="saveBtn">Save Data</button>
+		<script src="popup.js"></script>
+	</body>
+</html>
